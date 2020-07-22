@@ -1,6 +1,6 @@
 Welcome to the Design-Patterns wiki!
 
-**Factory Design Pattern (creational pattern) **
+**Factory Design Pattern (creational pattern)**
 - In Factory pattern, we create an object without exposing the creation logic to the client and refer to newly created object using a common interface.
 - Check Code example, Create one class OperatingSystemFactory > getInstace("Open"). Based on passed value in getInstace() , it will return an object.
 
